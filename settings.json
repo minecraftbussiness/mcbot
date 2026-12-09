@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "hoki.aternos.host",
+    "ip": "rohan.aternos.host",
     "port": 28528,
     "version": "1.20.1",
     "try-creative": false
